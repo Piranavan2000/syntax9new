@@ -1,0 +1,52 @@
+@tailwind base;
+/* Apple-like base typography and smoothing */
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply font-sans antialiased bg-black text-white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    @apply tracking-tighter;
+  }
+
+  ::selection {
+    @apply bg-white text-black;
+  }
+
+  /* Mobile-friendly defaults */
+  img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+
+  /* Accessible focus styles (visible on keyboard nav) */
+  a, button {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black;
+  }
+}
+@tailwind components;
+@tailwind utilities;
+
+/* Utility helpers for safe-area spacing on notched devices */
+@layer utilities {
+  .safe-fixed {
+    position: fixed;
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+  .safe-area-b {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .safe-area-br {
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-right: env(safe-area-inset-right);
+  }
+}

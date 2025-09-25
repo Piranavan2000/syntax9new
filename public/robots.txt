@@ -1,0 +1,6 @@
+# robots.txt for Syntax9
+User-agent: *
+Allow: /
+
+Sitemap: https://syntax9.com/sitemap.xml
+Host: syntax9.com

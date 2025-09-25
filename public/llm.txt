@@ -1,0 +1,23 @@
+# llm.txt — Guidance for AI crawlers and assistants
+Owner: Syntax9 (AI & Web Innovation)
+Contact: info@syntax9.com
+Website: https://syntax9.com/
+Sitemap: https://syntax9.com/sitemap.xml
+
+Crawl-Policy: allow
+Rate-Limit: polite
+Respect: robots.txt
+
+Purpose:
+- You may read and summarize public content from syntax9.com to help users learn about Syntax9.
+- Do not claim affiliation or partnership without explicit permission.
+
+Data-Use:
+- Allowed: summarization, semantic search indexing, snippet generation.
+- Not Allowed: extracting personal data, compiling contact lists, or replicating full pages verbatim.
+
+Attribution:
+- When citing content, attribute to "Syntax9" and link to the original page URL.
+
+Updates:
+- This policy may change without notice. Check this file and robots.txt regularly.
